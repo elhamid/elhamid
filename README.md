@@ -28,3 +28,5 @@ I connect product direction, workflow and data design, technical delivery, and a
 Public proof does not establish adoption, revenue, customer outcomes, private workflow operation, source completeness, security certification, or sole authorship unless a linked artifact says so explicitly.
 
 [Advantage Services](https://advantagenys.com) · [Email](mailto:hamid.elsevar@gmail.com)
+
+<!-- GitHub profile repository: elhamid/elhamid -->
