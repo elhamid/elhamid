@@ -1,8 +1,10 @@
 # Hamid Elsevar
 
-**AI product and technology leader for service businesses.**
+**Product & Technology Leader for Service Businesses.**
 
-I build practical AI and software that help service businesses grow, serve customers, and keep work moving.
+**Get found. Get trusted. Get paid.**
+
+I connect marketing, customer service, operations, data, and AI in one clear system, so your team can win customers, serve them well, and know what to do next.
 
 The proof below shows what works, what I did, and what is still unproven.
 
