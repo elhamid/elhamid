@@ -1,40 +1,31 @@
 # Hamid Elsevar
 
-**Product & Technology Leader for Service Businesses.**
+**Builder. I turn unclear business problems into working products and AI systems.**
 
-**Get found. Get trusted. Get paid.**
+I work across business, product, operations, and technology. I can lead the work, bring in the right people, or get hands-on—whatever moves it from an idea to something people can use.
 
-I connect marketing, customer service, operations, data, and AI in one clear system, so your team can win customers, serve them well, and know what to do next.
+## Public work
 
-The proof below shows what works, what I did, and what is still unproven.
+- **[LLM Council](https://github.com/elhamid/llm-council)** — I extended Karpathy's open-source project with conversation persistence, decision traces, duplicate-judge fixes, regression checks, and an MCP integration.
 
-## Start with the proof
+## Current product work
 
-### [AdvantageOS — sanitized contribution proof](https://github.com/elhamid/advantage-services-public-proof)
+Most of my current work lives in private repositories because it belongs to operating businesses. I describe it here without exposing customer data or proprietary source.
 
-AdvantageOS connects client context, service work, and human decisions at Advantage Services. The public repository shows the problem, my bounded contribution, a sanitized workflow map, provenance, and verification steps without exposing client data or private product source.
+- **AdvantageOS** — product lead and hands-on builder for Advantage Services' operating system, spanning discovery, CRM, service delivery, and human-reviewed AI.
+- **Hafiz** — a personal AI system that brings voice, text, screen, calendar, email, memory, and supervised agents together.
+- **WisePal** — my portfolio and product workspace for turning ideas into working software.
 
-**[Inspect the AdvantageOS proof →](https://github.com/elhamid/advantage-services-public-proof)**
+## How I work
 
-## Product portfolio
+Understand the real problem. Build the smallest useful path. Test the complete journey. Keep private data and consequential actions under human control.
 
-AdvantageOS is the flagship. The broader portfolio includes:
+## Tools
 
-- **TruArc** — a working CRM for independent professional readers, an underserved community overlooked by mainstream business software.
-- **SOFI** — a studio operating system in development.
-- **Domiwell / Radar** — a property system in development, with Radar as one intelligence layer.
-- **Layover** — working service-order software; real-world service operations remain unproven.
+`Next.js` · `React` · `TypeScript` · `Python` · `FastAPI` · `Supabase/Postgres` · `MCP` · `RAG` · `Playwright`
 
-These are maturity descriptions, not public proof or demo claims.
+Open to **corp-to-corp consulting and contract work** in New York or remote.
 
-## Working method
-
-Start with the customer's problem. Build the smallest useful path. Use AI to organize the work while people keep control of important decisions.
-
-## Proof boundary
-
-**No approved outcome claim.** Public proof does not establish adoption, revenue, savings, customer outcomes, private workflow operation, source completeness, security certification, or sole authorship unless a linked artifact says so explicitly.
-
-[Advantage role](https://advantagenys.com/hamid) · [LinkedIn](https://www.linkedin.com/in/helsevar) · [Email](mailto:hamid.elsevar@gmail.com)
+[Portfolio](https://hamid.wisepal.ai) · [LinkedIn](https://www.linkedin.com/in/helsevar) · [Email](mailto:hamid.elsevar@gmail.com)
 
 <!-- GitHub profile repository: elhamid/elhamid -->
